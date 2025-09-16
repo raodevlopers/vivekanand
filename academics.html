@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academics | Vivekanand School Kund Mandi, Rewari</title>
+    <meta name="description" content="Explore the CBSE curriculum at Vivekanand School. Details on class-wise subjects, homework portal, e-library, and our focus on academic excellence.">
+    
+    <meta property="og:title" content="Academics at Vivekanand School Kund Mandi">
+    <meta property="og:description" content="Our academic program is designed to foster critical thinking and a love for learning, following the CBSE curriculum.">
+    <meta property="og:image" content="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vivekanandschoolkund.com/academics.html">
+
+    <link rel="icon" href="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ================================================================================
+        SHARED CSS STYLES
+        ================================================================================ */
+        :root { --primary-color: #007BFF; --secondary-color: #0056b3; --accent-color: #17a2b8; --heading-color: #1d2d44; --text-color: #343a40; --bg-color: #ffffff; --surface-color: #f8f9fa; --border-color: #dee2e6; --card-shadow: 0 4px 15px rgba(0,0,0,0.07); --border-radius: 12px; --transition-speed: 0.3s ease; font-size: 16px; }
+        [data-theme='dark'] { --primary-color: #3b82f6; --secondary-color: #60a5fa; --accent-color: #2dd4bf; --heading-color: #f1f5f9; --text-color: #cbd5e1; --bg-color: #0f172a; --surface-color: #1e293b; --border-color: #334155; --card-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+        * { margin: 0; padding: 0; box-sizing: border-box; } html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.7; background-color: var(--bg-color); color: var(--text-color); transition: background-color var(--transition-speed), color var(--transition-speed); }
+        h1, h2, h3, h4 { line-height: 1.3; margin-bottom: 1rem; font-weight: 600; color: var(--heading-color); }
+        h1 { font-size: 3rem; } h2 { font-size: 2.25rem; } h3 { font-size: 1.5rem; }
+        a { text-decoration: none; color: var(--primary-color); transition: color var(--transition-speed); } a:hover { color: var(--secondary-color); }
+        img { max-width: 100%; height: auto; display: block; } ul { list-style: none; }
+        section { padding: 5rem 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { position: relative; display: inline-block; padding-bottom: 0.5rem; }
+        .section-title h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--primary-color); border-radius: 2px; }
+        .grid { display: grid; gap: 2rem; }
+        .btn { display: inline-block; padding: 0.8rem 2rem; background-image: linear-gradient(45deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: #fff; border-radius: 50px; font-weight: 600; transition: all var(--transition-speed); border: none; cursor: pointer; box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); } .btn:hover { transform: translateY(-3px); box-shadow: 0 7px 20px rgba(0, 123, 255, 0.4); color: #fff; }
+        .card { background-color: var(--bg-color); padding: 2.5rem; border-radius: var(--border-radius); box-shadow: var(--card-shadow); transition: transform var(--transition-speed), box-shadow var(--transition-speed); border: 1px solid var(--border-color); } .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); } [data-theme='dark'] .card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .hidden { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; } .visible { opacity: 1; transform: translateY(0); }
+        .site-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--bg-color); padding: 0.25rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: background-color var(--transition-speed), box-shadow var(--transition-speed), padding var(--transition-speed); } [data-theme='dark'] .site-header { background-color: var(--bg-color); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; } .logo { height: 60px; margin-right: 1rem; } .school-name { font-size: 1.25rem; font-weight: 700; color: var(--heading-color); } .nav-links { display: flex; align-items: center; gap: 2rem; } .nav-links a { font-weight: 500; color: var(--text-color); padding: 0.5rem 0; position: relative; } .nav-links a.active, .nav-links a:hover { color: var(--primary-color); } .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--primary-color); transition: width var(--transition-speed); } .nav-links a:hover::after, .nav-links a.active::after { width: 100%; } .header-actions { display: flex; align-items: center; gap: 1rem; } .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--heading-color); } .theme-switch { position: relative; display: inline-block; width: 50px; height: 26px; } .theme-switch input { opacity: 0; width: 0; height: 0; } .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 26px; } .slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; } input:checked + .slider { background-color: var(--primary-color); } input:checked + .slider:before { transform: translateX(24px); } .slider .fa-sun, .slider .fa-moon { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; font-size: 12px; } .slider .fa-moon { left: 5px; } .slider .fa-sun { right: 5px; }
+        @media (max-width: 992px) { .nav-links { display: none; } .hamburger { display: block; } .main-nav.open .nav-links { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-color); box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 1rem; gap: 1rem; } .main-nav.open .nav-links a { color: var(--text-color); width: 100%; text-align: center; } }
+        .site-footer { background-color: var(--heading-color); color: #cbd5e1; padding: 4rem 1.5rem 1.5rem; } .footer-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); } .footer-col h4 { color: #fff; margin-bottom: 1.5rem; } .footer-col p, .footer-col ul li { margin-bottom: 0.75rem; } .footer-col a { color: #94a3b8; } .footer-col a:hover { color: #fff; } .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); margin-top: 2rem; } .footer-credit a { color: #fff; font-weight: bold; }
+        
+        /* ================================================================================
+        PAGE-SPECIFIC CSS
+        ================================================================================ */
+        .page-header { padding-top: 120px; padding-bottom: 60px; text-align: center; background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1740&auto=format=fit=crop') center/cover no-repeat; color: #fff; }
+        .page-header h1 { color: #fff; }
+
+        /* Tabs for Subjects */
+        .tabs-container { display: flex; border-bottom: 2px solid var(--border-color); margin-bottom: 2rem; }
+        .tab-btn { padding: 1rem 1.5rem; cursor: pointer; border: none; background: none; font-weight: 500; font-size: 1rem; color: var(--text-color); border-bottom: 2px solid transparent; }
+        .tab-btn.active { color: var(--primary-color); border-bottom-color: var(--primary-color); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fade-in 0.5s; }
+        @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+        .subject-list { list-style: disc; padding-left: 1.5rem; }
+
+        /* Homework Portal */
+        .homework-filters { display: flex; gap: 1rem; margin-bottom: 2rem; }
+        .homework-filters select { padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); background-color: var(--bg-color); color: var(--text-color); }
+        .homework-table { width: 100%; border-collapse: collapse; text-align: left; }
+        .homework-table th, .homework-table td { padding: 1rem; border-bottom: 1px solid var(--border-color); }
+        .homework-table th { background-color: var(--surface-color); }
+        
+        /* Modal and Report Card */
+        .modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.6); }
+        .modal-content { background-color: var(--bg-color); margin: 10% auto; padding: 2.5rem; border-radius: var(--border-radius); max-width: 600px; position: relative; animation: slide-in 0.4s ease-out; }
+        @keyframes slide-in { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .modal-close { position: absolute; top: 1rem; right: 1.5rem; color: #aaa; font-size: 1.5rem; font-weight: bold; cursor: pointer; }
+        .report-card-table { width: 100%; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="index.html" class="logo-container"><img src="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" alt="Vivekanand School Kund Mandi Logo" class="logo" id="headerLogo"><span class="school-name" id="headerSchoolName"></span></a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="academics.html" class="active">Academics</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" for="theme-toggle" title="Toggle dark mode"><input type="checkbox" id="theme-toggle"><span class="slider"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></span></label>
+                <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <header class="page-header">
+            <div class="container hidden">
+                <h1>Academics</h1>
+                <p>Nurturing Minds for a Bright Future</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid" style="grid-template-columns: 1fr 2fr; align-items: start;">
+                    <div class="card hidden">
+                        <h3>Our Curriculum</h3>
+                        <p>We are affiliated with the <strong>Central Board of Secondary Education (CBSE)</strong>, New Delhi. Our curriculum is designed to be comprehensive, balanced, and relevant to the needs of a rapidly changing world.</p>
+                        <p>We emphasize inquiry-based learning, critical thinking, and practical skills to ensure holistic development.</p>
+                    </div>
+                    <div class="card hidden">
+                        <h3>Class-wise Subjects</h3>
+                        <div id="subjectTabsContainer">
+                            <div class="tabs-container">
+                                <button class="tab-btn active" data-tab="primary">Primary (1-5)</button>
+                                <button class="tab-btn" data-tab="middle">Middle (6-8)</button>
+                                <button class="tab-btn" data-tab="secondary">Secondary (9-10)</button>
+                                <button class="tab-btn" data-tab="senior">Senior Sec. (11-12)</button>
+                            </div>
+                            <div id="primary" class="tab-content active"><ul class="subject-list"><li>English</li><li>Hindi</li><li>Mathematics</li><li>Environmental Science (EVS)</li><li>Computer Science</li></ul></div>
+                            <div id="middle" class="tab-content"><ul class="subject-list"><li>English</li><li>Hindi</li><li>Sanskrit</li><li>Mathematics</li><li>Science (Physics, Chemistry, Biology)</li><li>Social Science (History, Geography, Civics)</li></ul></div>
+                            <div id="secondary" class="tab-content"><ul class="subject-list"><li>English</li><li>Hindi</li><li>Mathematics</li><li>Science</li><li>Social Science</li><li>Information Technology</li></ul></div>
+                            <div id="senior" class="tab-content"><p><strong>Science:</strong> English, Physics, Chemistry, Biology/Maths, Computer Science</p><p><strong>Commerce:</strong> English, Accountancy, Business Studies, Economics, Mathematics</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="homework" class="section" style="background-color: var(--surface-color);">
+            <div class="container">
+                <div class="section-title hidden"><h2>Homework & Assignments</h2></div>
+                <div class="card hidden">
+                    <div class="homework-filters">
+                        <select id="classFilter"><option value="all">All Classes</option><option>Class 10</option><option>Class 9</option><option>Class 8</option></select>
+                        <select id="subjectFilter"><option value="all">All Subjects</option><option>Mathematics</option><option>Science</option><option>English</option></select>
+                    </div>
+                    <div class="homework-table-container">
+                        <table class="homework-table">
+                            <thead><tr><th>Date</th><th>Class</th><th>Subject</th><th>Assignment</th></tr></thead>
+                            <tbody id="homeworkTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                 <div class="grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+                    <div class="hidden">
+                        <div class="section-title" style="text-align:left;"><h2>Examinations</h2></div>
+                        <div class="card">
+                            <p>We follow a continuous and comprehensive evaluation (CCE) pattern with periodic tests, half-yearly, and annual examinations to assess student progress.</p>
+                            <button class="btn" id="viewReportCardBtn" style="margin-top: 1rem;">View Sample Report Card</button>
+                        </div>
+                    </div>
+                    <div class="hidden">
+                        <div class="section-title" style="text-align:left;"><h2>E-Library & Resources</h2></div>
+                        <div class="card">
+                            <ul id="resourceList">
+                                </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <div id="reportModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalCloseBtn">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col"> <h4 id="footerSchoolName"></h4> <p id="footerAddress"></p> </div>
+            <div class="footer-col"> <h4>Quick Links</h4> <ul> <li><a href="about.html">About Us</a></li> <li><a href="admissions.html">Admissions</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="contact.html">Contact</a></li> </ul> </div>
+            <div class="footer-col"> <h4>Contact Us</h4> <p><i class="fas fa-phone"></i> <a href="tel:" id="footerPhone"></a></p> <p><i class="fas fa-envelope"></i> <a href="mailto:" id="footerEmail"></a></p> </div>
+        </div>
+        <div class="footer-bottom"> <p class="footer-credit" id="footerCredit"></p> </div>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        
+        const SITE_DATA = { schoolName: "Vivekanand Senior Secondary School, Kund", phone: "+91 94668 43421", email: "yadav.vivek2325@gmail.com", address: "VPO, Mehtawas Road, Kund Mandi, Rewari, Haryana 123102", footerCredit: { text: "website powered by", developer: "Rao Devlopers", link: "https://raodevlopers.xyz" } };
+        const HOMEWORK = [
+            { date: '2025-09-15', class: 'Class 10', subject: 'Mathematics', assignment: 'Complete Chapter 5, Exercise 5.3 in notebook.' },
+            { date: '2025-09-15', class: 'Class 9', subject: 'Science', assignment: 'Draw a neat diagram of the human heart and label its parts.' },
+            { date: '2025-09-14', class: 'Class 10', subject: 'English', assignment: 'Write a summary of the poem "The Road Not Taken".' },
+            { date: '2025-09-14', class: 'Class 8', subject: 'Science', assignment: 'Read Chapter 3 on Synthetic Fibres and Plastics.' },
+        ];
+        const RESOURCES = [ { name: "NCERT Textbooks", url: "#" }, { name: "CBSE Official Website", url: "#" }, { name: "Khan Academy", url: "#" } ];
+        const SAMPLE_REPORT = { name: "Rohan Kumar", class: "10", roll: "21", marks: [ { subject: "English", score: "85/100" }, { subject: "Mathematics", score: "92/100" }, { subject: "Science", score: "88/100" }, { subject: "Social Science", score: "82/100" }, { subject: "Hindi", score: "90/100" } ], overall: "87.4%", remarks: "Excellent" };
+
+        function populateGlobalUI() { /* Shared logic */ document.getElementById('headerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerAddress').textContent = SITE_DATA.address; const fPhone = document.getElementById('footerPhone'); fPhone.textContent = SITE_DATA.phone; fPhone.href = `tel:${SITE_DATA.phone}`; const fEmail = document.getElementById('footerEmail'); fEmail.textContent = SITE_DATA.email; fEmail.href = `mailto:${SITE_DATA.email}`; document.getElementById('footerCredit').innerHTML = `${SITE_DATA.footerCredit.text} <a href="${SITE_DATA.footerCredit.link}" target="_blank" rel="noopener noreferrer"><strong>${SITE_DATA.footerCredit.developer}</strong></a> &copy; ${new Date().getFullYear()}`; }
+        const header = document.getElementById('siteHeader');
+        const hamburger = document.getElementById('hamburger'); const mainNav = document.getElementById('mainNav'); hamburger.addEventListener('click', () => { mainNav.classList.toggle('open'); hamburger.querySelector('i').classList.toggle('fa-bars'); hamburger.querySelector('i').classList.toggle('fa-times'); });
+        const themeToggle = document.getElementById('theme-toggle'); const currentTheme = localStorage.getItem('theme'); if (currentTheme) { document.documentElement.setAttribute('data-theme', currentTheme); if (currentTheme === 'dark') themeToggle.checked = true; } themeToggle.addEventListener('change', function() { const theme = this.checked ? 'dark' : 'light'; document.documentElement.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); });
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } }); }, { threshold: 0.1 }); document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+        
+        /* --- TABS --- */
+        const tabsContainer = document.getElementById('subjectTabsContainer');
+        tabsContainer.addEventListener('click', (e) => {
+            if (e.target.classList.contains('tab-btn')) {
+                tabsContainer.querySelector('.active').classList.remove('active');
+                e.target.classList.add('active');
+                const tabId = e.target.dataset.tab;
+                tabsContainer.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                document.getElementById(tabId).classList.add('active');
+            }
+        });
+
+        /* --- HOMEWORK PORTAL --- */
+        const classFilter = document.getElementById('classFilter');
+        const subjectFilter = document.getElementById('subjectFilter');
+        const homeworkTableBody = document.getElementById('homeworkTableBody');
+
+        function renderHomework(classF = 'all', subjectF = 'all') {
+            const filtered = HOMEWORK.filter(hw => (classF === 'all' || hw.class === classF) && (subjectF === 'all' || hw.subject === subjectF));
+            homeworkTableBody.innerHTML = filtered.map(hw => `<tr><td>${hw.date}</td><td>${hw.class}</td><td>${hw.subject}</td><td>${hw.assignment}</td></tr>`).join('');
+        }
+        classFilter.addEventListener('change', () => renderHomework(classFilter.value, subjectFilter.value));
+        subjectFilter.addEventListener('change', () => renderHomework(classFilter.value, subjectFilter.value));
+        
+        /* --- RESOURCES --- */
+        document.getElementById('resourceList').innerHTML = RESOURCES.map(r => `<li><a href="${r.url}" target="_blank" rel="noopener"><i class="fas fa-link"></i> ${r.name}</a></li>`).join('');
+
+        /* --- REPORT CARD MODAL --- */
+        const modal = document.getElementById('reportModal');
+        const modalContentEl = document.getElementById('modalContent');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        document.getElementById('viewReportCardBtn').addEventListener('click', () => {
+            let reportHtml = `<h3>Sample Report Card</h3><p><strong>Name:</strong> ${SAMPLE_REPORT.name} | <strong>Class:</strong> ${SAMPLE_REPORT.class}</p>`;
+            reportHtml += `<table class="homework-table report-card-table"><thead><tr><th>Subject</th><th>Score</th></tr></thead><tbody>`;
+            SAMPLE_REPORT.marks.forEach(m => { reportHtml += `<tr><td>${m.subject}</td><td>${m.score}</td></tr>`; });
+            reportHtml += `</tbody></table><p style="margin-top: 1rem;"><strong>Overall: ${SAMPLE_REPORT.overall} | Remarks: ${SAMPLE_REPORT.remarks}</strong></p>`;
+            modalContentEl.innerHTML = reportHtml;
+            modal.style.display = 'block';
+        });
+        function closeModal() { modal.style.display = 'none'; }
+        modalCloseBtn.onclick = closeModal; window.onclick = (event) => { if (event.target == modal) closeModal(); };
+
+        /* --- INITIALIZE --- */
+        populateGlobalUI();
+        renderHomework();
+    });
+    </script>
+</body>
+</html>

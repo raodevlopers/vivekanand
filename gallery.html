@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Vivekanand School Kund Mandi, Rewari</title>
+    <meta name="description" content="View photos and videos from events, activities, and campus life at Vivekanand School Kund. See our vibrant school community in action.">
+    
+    <meta property="og:title" content="Gallery - Vivekanand School Kund Mandi">
+    <meta property="og:description" content="A glimpse into the life at our school. Explore our gallery of events, achievements, and facilities.">
+    <meta property="og:image" content="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vivekanandschoolkund.com/gallery.html">
+
+    <link rel="icon" href="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ================================================================================
+        SHARED CSS STYLES
+        ================================================================================ */
+        :root { --primary-color: #007BFF; --secondary-color: #0056b3; --accent-color: #17a2b8; --heading-color: #1d2d44; --text-color: #343a40; --bg-color: #ffffff; --surface-color: #f8f9fa; --border-color: #dee2e6; --card-shadow: 0 4px 15px rgba(0,0,0,0.07); --border-radius: 12px; --transition-speed: 0.3s ease; font-size: 16px; }
+        [data-theme='dark'] { --primary-color: #3b82f6; --secondary-color: #60a5fa; --accent-color: #2dd4bf; --heading-color: #f1f5f9; --text-color: #cbd5e1; --bg-color: #0f172a; --surface-color: #1e293b; --border-color: #334155; --card-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+        * { margin: 0; padding: 0; box-sizing: border-box; } html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.7; background-color: var(--bg-color); color: var(--text-color); transition: background-color var(--transition-speed), color var(--transition-speed); }
+        h1, h2, h3, h4 { line-height: 1.3; margin-bottom: 1rem; font-weight: 600; color: var(--heading-color); }
+        h1 { font-size: 3rem; } h2 { font-size: 2.25rem; } h3 { font-size: 1.5rem; }
+        a { text-decoration: none; color: var(--primary-color); transition: color var(--transition-speed); } a:hover { color: var(--secondary-color); }
+        img { max-width: 100%; height: auto; display: block; } ul { list-style: none; }
+        section { padding: 5rem 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { position: relative; display: inline-block; padding-bottom: 0.5rem; }
+        .section-title h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--primary-color); border-radius: 2px; }
+        .grid { display: grid; gap: 2rem; }
+        .hidden { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; } .visible { opacity: 1; transform: translateY(0); }
+        .site-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--bg-color); padding: 0.25rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: background-color var(--transition-speed), box-shadow var(--transition-speed), padding var(--transition-speed); } [data-theme='dark'] .site-header { background-color: var(--bg-color); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; } .logo { height: 60px; margin-right: 1rem; } .school-name { font-size: 1.25rem; font-weight: 700; color: var(--heading-color); } .nav-links { display: flex; align-items: center; gap: 2rem; } .nav-links a { font-weight: 500; color: var(--text-color); padding: 0.5rem 0; position: relative; } .nav-links a.active, .nav-links a:hover { color: var(--primary-color); } .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--primary-color); transition: width var(--transition-speed); } .nav-links a:hover::after, .nav-links a.active::after { width: 100%; } .header-actions { display: flex; align-items: center; gap: 1rem; } .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--heading-color); } .theme-switch { position: relative; display: inline-block; width: 50px; height: 26px; } .theme-switch input { opacity: 0; width: 0; height: 0; } .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 26px; } .slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; } input:checked + .slider { background-color: var(--primary-color); } input:checked + .slider:before { transform: translateX(24px); } .slider .fa-sun, .slider .fa-moon { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; font-size: 12px; } .slider .fa-moon { left: 5px; } .slider .fa-sun { right: 5px; }
+        @media (max-width: 992px) { .nav-links { display: none; } .hamburger { display: block; } .main-nav.open .nav-links { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-color); box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 1rem; gap: 1rem; } .main-nav.open .nav-links a { color: var(--text-color); width: 100%; text-align: center; } }
+        .site-footer { background-color: var(--heading-color); color: #cbd5e1; padding: 4rem 1.5rem 1.5rem; } .footer-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); } .footer-col h4 { color: #fff; margin-bottom: 1.5rem; } .footer-col p, .footer-col ul li { margin-bottom: 0.75rem; } .footer-col a { color: #94a3b8; } .footer-col a:hover { color: #fff; } .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); margin-top: 2rem; } .footer-credit a { color: #fff; font-weight: bold; }
+        
+        /* ================================================================================
+        PAGE-SPECIFIC CSS
+        ================================================================================ */
+        .page-header { padding-top: 120px; padding-bottom: 60px; text-align: center; background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1517486808906-6538cb3f3675?q=80&w=1740&auto=format=fit=crop') center/cover no-repeat; color: #fff; }
+        .page-header h1 { color: #fff; }
+
+        /* Gallery Grid */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+        .gallery-item { border-radius: var(--border-radius); overflow: hidden; position: relative; cursor: pointer; box-shadow: var(--card-shadow); aspect-ratio: 1 / 1; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item::after { content: '\f00e'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; font-size: 2.5rem; opacity: 0; transition: opacity 0.4s ease; background-color: rgba(0,0,0,0.4); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-item:hover::after { opacity: 1; }
+
+        /* Video Section */
+        .video-grid { grid-template-columns: 1fr 1fr; }
+        .video-wrapper { position: relative; padding-bottom: 56.25%; /* 16:9 aspect ratio */ height: 0; overflow: hidden; border-radius: var(--border-radius); box-shadow: var(--card-shadow); }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        @media (max-width: 768px) { .video-grid { grid-template-columns: 1fr; } }
+        
+        /* Lightbox CSS */
+        .lightbox { display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); justify-content: center; align-items: center; }
+        .lightbox.active { display: flex; }
+        .lightbox-content { position: relative; max-width: 90vw; max-height: 80vh; animation: zoomIn 0.4s ease-out; }
+        .lightbox-content img { width: 100%; height: 100%; object-fit: contain; }
+        @keyframes zoomIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        .lightbox-close, .lightbox-next, .lightbox-prev { position: absolute; color: #fff; font-size: 2.5rem; cursor: pointer; z-index: 2001; user-select: none; transition: opacity 0.2s; }
+        .lightbox-close:hover, .lightbox-next:hover, .lightbox-prev:hover { opacity: 0.7; }
+        .lightbox-close { top: 20px; right: 30px; }
+        .lightbox-next { right: 20px; top: 50%; transform: translateY(-50%); }
+        .lightbox-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+        .lightbox-caption { position: absolute; bottom: -50px; left: 0; width: 100%; text-align: center; color: #eee; font-size: 1.1rem; }
+        .slideshow-controls { position: absolute; top: 25px; left: 50%; transform: translateX(-50%); }
+        .slideshow-controls button { background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="index.html" class="logo-container"><img src="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" alt="Vivekanand School Kund Mandi Logo" class="logo" id="headerLogo"><span class="school-name" id="headerSchoolName"></span></a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="academics.html">Academics</a></li><li><a href="gallery.html" class="active">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" for="theme-toggle" title="Toggle dark mode"><input type="checkbox" id="theme-toggle"><span class="slider"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></span></label>
+                <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <header class="page-header">
+            <div class="container hidden">
+                <h1>Our Gallery</h1>
+                <p>Capturing Moments of Learning, Fun, and Achievement</p>
+            </div>
+        </header>
+
+        <section id="photos" class="section">
+            <div class="container">
+                <div class="section-title hidden"><h2>Photo Gallery</h2></div>
+                <div class="gallery-grid" id="galleryGrid">
+                    </div>
+            </div>
+        </section>
+
+        <section id="videos" class="section" style="background-color: var(--surface-color);">
+            <div class="container">
+                <div class="section-title hidden"><h2>Video Gallery</h2></div>
+                <div class="grid video-grid">
+                    <div class="video-wrapper hidden">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-wrapper hidden">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+        <div class="slideshow-controls">
+            <button id="slideshowPlayPause" aria-label="Play/Pause Slideshow"><i class="fas fa-play"></i></button>
+        </div>
+        <div class="lightbox-content">
+            <img src="" id="lightboxImg" alt="Gallery image">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col"> <h4 id="footerSchoolName"></h4> <p id="footerAddress"></p> </div>
+            <div class="footer-col"> <h4>Quick Links</h4> <ul> <li><a href="about.html">About Us</a></li> <li><a href="admissions.html">Admissions</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="contact.html">Contact</a></li> </ul> </div>
+            <div class="footer-col"> <h4>Contact Us</h4> <p><i class="fas fa-phone"></i> <a href="tel:" id="footerPhone"></a></p> <p><i class="fas fa-envelope"></i> <a href="mailto:" id="footerEmail"></a></p> </div>
+        </div>
+        <div class="footer-bottom"> <p class="footer-credit" id="footerCredit"></p> </div>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        
+        const SITE_DATA = { schoolName: "Vivekanand Senior Secondary School, Kund", phone: "+91 94668 43421", email: "yadav.vivek2325@gmail.com", address: "VPO, Mehtawas Road, Kund Mandi, Rewari, Haryana 123102", footerCredit: { text: "website powered by", developer: "Rao Devlopers", link: "https://raodevlopers.xyz" } };
+        /* --- ✏️ EDIT GALLERY IMAGES HERE --- */
+        const GALLERY_IMAGES = [
+            { url: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=870', caption: 'Annual Day Celebrations 2024' },
+            { url: 'https://images.unsplash.com/photo-1594495894542-a46cc73e081a?q=80&w=872', caption: 'Our School Campus' },
+            { url: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=870', caption: 'Graduation Ceremony' },
+            { url: 'https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?q=80&w=872', caption: 'Science Fair Winners' },
+            { url: 'https://images.unsplash.com/photo-1543286386-713bdd548da4?q=80&w=870', caption: 'Students in the Library' },
+            { url: 'https://images.unsplash.com/photo-1616469829935-c2f334a065c7?q=80&w=870', caption: 'Sports Day Events' },
+            { url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=871', caption: 'Interactive Classroom Session' },
+            { url: 'https://images.unsplash.com/photo-1581093450021-4a7360e9a3ea?q=80&w=870', caption: 'Students in the Computer Lab' },
+        ];
+        
+        function populateGlobalUI() { /* Shared logic */ document.getElementById('headerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerAddress').textContent = SITE_DATA.address; const fPhone = document.getElementById('footerPhone'); fPhone.textContent = SITE_DATA.phone; fPhone.href = `tel:${SITE_DATA.phone}`; const fEmail = document.getElementById('footerEmail'); fEmail.textContent = SITE_DATA.email; fEmail.href = `mailto:${SITE_DATA.email}`; document.getElementById('footerCredit').innerHTML = `${SITE_DATA.footerCredit.text} <a href="${SITE_DATA.footerCredit.link}" target="_blank" rel="noopener noreferrer"><strong>${SITE_DATA.footerCredit.developer}</strong></a> &copy; ${new Date().getFullYear()}`; }
+        const header = document.getElementById('siteHeader');
+        const hamburger = document.getElementById('hamburger'); const mainNav = document.getElementById('mainNav'); hamburger.addEventListener('click', () => { mainNav.classList.toggle('open'); hamburger.querySelector('i').classList.toggle('fa-bars'); hamburger.querySelector('i').classList.toggle('fa-times'); });
+        const themeToggle = document.getElementById('theme-toggle'); const currentTheme = localStorage.getItem('theme'); if (currentTheme) { document.documentElement.setAttribute('data-theme', currentTheme); if (currentTheme === 'dark') themeToggle.checked = true; } themeToggle.addEventListener('change', function() { const theme = this.checked ? 'dark' : 'light'; document.documentElement.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); });
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } }); }, { threshold: 0.1 }); document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+        
+        /* --- PAGE-SPECIFIC LOGIC --- */
+        const galleryGrid = document.getElementById('galleryGrid');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        let currentIndex = 0;
+        let slideshowInterval = null;
+
+        function renderGallery() {
+            galleryGrid.innerHTML = GALLERY_IMAGES.map((img, index) => `
+                <div class="gallery-item hidden" data-index="${index}">
+                    <img src="${img.url}" alt="${img.caption}" loading="lazy">
+                </div>
+            `).join('');
+            // We need to re-observe the newly added elements
+            document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+        }
+
+        function showImage(index) {
+            const imgData = GALLERY_IMAGES[index];
+            lightboxImg.src = imgData.url;
+            lightboxCaption.textContent = imgData.caption;
+            currentIndex = index;
+        }
+
+        function openLightbox(index) {
+            lightbox.classList.add('active');
+            showImage(index);
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            stopSlideshow();
+        }
+
+        function showNext() { showImage((currentIndex + 1) % GALLERY_IMAGES.length); }
+        function showPrev() { showImage((currentIndex - 1 + GALLERY_IMAGES.length) % GALLERY_IMAGES.length); }
+
+        function toggleSlideshow() {
+            const icon = document.querySelector('#slideshowPlayPause i');
+            if (slideshowInterval) {
+                stopSlideshow();
+                icon.classList.remove('fa-pause');
+                icon.classList.add('fa-play');
+            } else {
+                startSlideshow();
+                icon.classList.remove('fa-play');
+                icon.classList.add('fa-pause');
+            }
+        }
+        function startSlideshow() { if (!slideshowInterval) { slideshowInterval = setInterval(showNext, 3000); } }
+        function stopSlideshow() { clearInterval(slideshowInterval); slideshowInterval = null; }
+
+        galleryGrid.addEventListener('click', e => {
+            const item = e.target.closest('.gallery-item');
+            if (item) { openLightbox(parseInt(item.dataset.index)); }
+        });
+
+        lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+        lightbox.querySelector('.lightbox-next').addEventListener('click', showNext);
+        lightbox.querySelector('.lightbox-prev').addEventListener('click', showPrev);
+        document.getElementById('slideshowPlayPause').addEventListener('click', toggleSlideshow);
+        
+        document.addEventListener('keydown', e => {
+            if (lightbox.classList.contains('active')) {
+                if (e.key === 'ArrowRight') showNext();
+                if (e.key === 'ArrowLeft') showPrev();
+                if (e.key === 'Escape') closeLightbox();
+            }
+        });
+        
+        /* --- INITIALIZE --- */
+        populateGlobalUI();
+        renderGallery();
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Vivekanand School Kund Mandi, Rewari</title>
+    <meta name="description" content="Contact Vivekanand School Kund. Find our address, phone number, email, and location on the map. Send us a message through our contact form.">
+    
+    <meta property="og:title" content="Contact Vivekanand School Kund Mandi">
+    <meta property="og:description" content="Get in touch with us. We are located at Kund Mandi, Rewari. Call or email us for any inquiries.">
+    <meta property="og:image" content="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vivekanandschoolkund.com/contact.html">
+
+    <link rel="icon" href="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ================================================================================
+        SHARED CSS STYLES
+        ================================================================================ */
+        :root { --primary-color: #007BFF; --secondary-color: #0056b3; --accent-color: #17a2b8; --heading-color: #1d2d44; --text-color: #343a40; --bg-color: #ffffff; --surface-color: #f8f9fa; --border-color: #dee2e6; --card-shadow: 0 4px 15px rgba(0,0,0,0.07); --border-radius: 12px; --transition-speed: 0.3s ease; font-size: 16px; }
+        [data-theme='dark'] { --primary-color: #3b82f6; --secondary-color: #60a5fa; --accent-color: #2dd4bf; --heading-color: #f1f5f9; --text-color: #cbd5e1; --bg-color: #0f172a; --surface-color: #1e293b; --border-color: #334155; --card-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+        * { margin: 0; padding: 0; box-sizing: border-box; } html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.7; background-color: var(--bg-color); color: var(--text-color); transition: background-color var(--transition-speed), color var(--transition-speed); }
+        h1, h2, h3, h4 { line-height: 1.3; margin-bottom: 1rem; font-weight: 600; color: var(--heading-color); }
+        h1 { font-size: 3rem; } h2 { font-size: 2.25rem; } h3 { font-size: 1.5rem; }
+        a { text-decoration: none; color: var(--primary-color); transition: color var(--transition-speed); } a:hover { color: var(--secondary-color); }
+        img { max-width: 100%; height: auto; display: block; } ul { list-style: none; }
+        section { padding: 5rem 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { position: relative; display: inline-block; padding-bottom: 0.5rem; }
+        .section-title h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--primary-color); border-radius: 2px; }
+        .grid { display: grid; gap: 2rem; }
+        .btn { display: inline-block; padding: 0.8rem 2rem; background-image: linear-gradient(45deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: #fff; border-radius: 50px; font-weight: 600; transition: all var(--transition-speed); border: none; cursor: pointer; box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); } .btn:hover { transform: translateY(-3px); box-shadow: 0 7px 20px rgba(0, 123, 255, 0.4); color: #fff; }
+        .card { background-color: var(--bg-color); padding: 2.5rem; border-radius: var(--border-radius); box-shadow: var(--card-shadow); transition: transform var(--transition-speed), box-shadow var(--transition-speed); border: 1px solid var(--border-color); } .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); } [data-theme='dark'] .card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .hidden { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; } .visible { opacity: 1; transform: translateY(0); }
+        .site-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--bg-color); padding: 0.25rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: background-color var(--transition-speed), box-shadow var(--transition-speed), padding var(--transition-speed); } [data-theme='dark'] .site-header { background-color: var(--bg-color); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; } .logo { height: 60px; margin-right: 1rem; } .school-name { font-size: 1.25rem; font-weight: 700; color: var(--heading-color); } .nav-links { display: flex; align-items: center; gap: 2rem; } .nav-links a { font-weight: 500; color: var(--text-color); padding: 0.5rem 0; position: relative; } .nav-links a.active, .nav-links a:hover { color: var(--primary-color); } .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--primary-color); transition: width var(--transition-speed); } .nav-links a:hover::after, .nav-links a.active::after { width: 100%; } .header-actions { display: flex; align-items: center; gap: 1rem; } .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--heading-color); } .theme-switch { position: relative; display: inline-block; width: 50px; height: 26px; } .theme-switch input { opacity: 0; width: 0; height: 0; } .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 26px; } .slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; } input:checked + .slider { background-color: var(--primary-color); } input:checked + .slider:before { transform: translateX(24px); } .slider .fa-sun, .slider .fa-moon { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; font-size: 12px; } .slider .fa-moon { left: 5px; } .slider .fa-sun { right: 5px; }
+        @media (max-width: 992px) { .nav-links { display: none; } .hamburger { display: block; } .main-nav.open .nav-links { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-color); box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 1rem; gap: 1rem; } .main-nav.open .nav-links a { color: var(--text-color); width: 100%; text-align: center; } }
+        .site-footer { background-color: var(--heading-color); color: #cbd5e1; padding: 4rem 1.5rem 1.5rem; } .footer-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); } .footer-col h4 { color: #fff; margin-bottom: 1.5rem; } .footer-col p, .footer-col ul li { margin-bottom: 0.75rem; } .footer-col a { color: #94a3b8; } .footer-col a:hover { color: #fff; } .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); margin-top: 2rem; } .footer-credit a { color: #fff; font-weight: bold; }
+        
+        /* ================================================================================
+        PAGE-SPECIFIC CSS
+        ================================================================================ */
+        .page-header { padding-top: 120px; padding-bottom: 60px; text-align: center; background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1596526131032-945c2e23a0e2?q=80&w=1887&auto=format=fit=crop') center/cover no-repeat; color: #fff; }
+        .page-header h1 { color: #fff; }
+
+        .contact-grid { grid-template-columns: 1fr 1.5fr; align-items: start; }
+        @media (max-width: 992px) { .contact-grid { grid-template-columns: 1fr; } }
+
+        .contact-details-item { display: flex; align-items: start; gap: 1.5rem; margin-bottom: 2rem; }
+        .contact-details-item .icon { font-size: 1.5rem; color: var(--primary-color); min-width: 25px; text-align: center; }
+        .contact-details-item a { word-break: break-all; }
+        .contact-details-item h4 { margin-bottom: 0.25rem; }
+
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; font-weight: 500; margin-bottom: 0.5rem; }
+        .form-group input, .form-group textarea { width: 100%; padding: 0.8rem 1rem; border: 1px solid var(--border-color); border-radius: 8px; font-size: 1rem; background-color: var(--surface-color); color: var(--text-color); transition: border-color var(--transition-speed), box-shadow var(--transition-speed); }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2); }
+        .error-message { color: #dc3545; font-size: 0.875rem; margin-top: 0.25rem; display: none; }
+
+        .map-container { border-radius: var(--border-radius); overflow: hidden; box-shadow: var(--card-shadow); line-height: 0; }
+        .map-container iframe { width: 100%; height: 450px; border: 0; }
+        
+        .modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.6); }
+        .modal-content { background-color: var(--bg-color); margin: 15% auto; padding: 2rem; border-radius: var(--border-radius); max-width: 500px; text-align: center; position: relative; animation: slide-in 0.4s ease-out; }
+        @keyframes slide-in { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .modal-close { position: absolute; top: 1rem; right: 1.5rem; color: #aaa; font-size: 1.5rem; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="index.html" class="logo-container"><img src="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" alt="Vivekanand School Kund Mandi Logo" class="logo" id="headerLogo"><span class="school-name" id="headerSchoolName"></span></a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="academics.html">Academics</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" for="theme-toggle" title="Toggle dark mode"><input type="checkbox" id="theme-toggle"><span class="slider"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></span></label>
+                <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <header class="page-header">
+            <div class="container hidden">
+                <h1>Contact Us</h1>
+                <p>We're here to help and answer any question you might have.</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid contact-grid">
+                    <div class="contact-details hidden">
+                        <div class="card">
+                            <div class="contact-details-item">
+                                <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div><h4>Address</h4><p id="contactAddress"></p></div>
+                            </div>
+                             <div class="contact-details-item">
+                                <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                                <div><h4>Phone</h4><p id="contactPhone"></p></div>
+                            </div>
+                             <div class="contact-details-item">
+                                <div class="icon"><i class="fas fa-envelope"></i></div>
+                                <div><h4>Email</h4><p><a href="#" id="contactEmailLink"></a></p></div>
+                            </div>
+                             <div class="contact-details-item">
+                                <div class="icon"><i class="fas fa-clock"></i></div>
+                                <div><h4>Office Hours</h4><p>Monday - Saturday<br>8:00 AM - 2:00 PM</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form hidden">
+                        <div class="card">
+                            <h3>Send Us a Message</h3>
+                            <form id="contactForm" novalidate>
+                                <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" required><span class="error-message">Name is required.</span></div>
+                                <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" required><span class="error-message">A valid email is required.</span></div>
+                                <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone"><span class="error-message">A valid 10-digit number is required (optional).</span></div>
+                                <div class="form-group"><label for="message">Message</label><textarea id="message" rows="5" required></textarea><span class="error-message">Message cannot be empty.</span></div>
+                                <button type="submit" class="btn">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 0;">
+            <div class="container hidden">
+                <div class="section-title"><h2>Our Location</h2></div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3513.882194686411!2d76.5159333150064!3d28.2713849825633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3912a76a50358897%3A0x9a5a3a2a3a5a3a2a!2sVivekanand%20Senior%20Secondary%20School!5e0!3m2!1sen!2sin!4v1663333333333" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalCloseBtn">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col"> <h4 id="footerSchoolName"></h4> <p id="footerAddress"></p> </div>
+            <div class="footer-col"> <h4>Quick Links</h4> <ul> <li><a href="about.html">About Us</a></li> <li><a href="admissions.html">Admissions</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="contact.html">Contact</a></li> </ul> </div>
+            <div class="footer-col"> <h4>Contact Us</h4> <p><i class="fas fa-phone"></i> <a href="tel:" id="footerPhone"></a></p> <p><i class="fas fa-envelope"></i> <a href="mailto:" id="footerEmail"></a></p> </div>
+        </div>
+        <div class="footer-bottom"> <p class="footer-credit" id="footerCredit"></p> </div>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        
+        const SITE_DATA = { schoolName: "Vivekanand Senior Secondary School, Kund", phone: "+91 94668 43421, +91 98968 07718", phoneLinks: ["+919466843421", "+919896807718"], email: "yadav.vivek2325@gmail.com", address: "VPO, Mehtawas Road, near PNB Bank and the Railway Station, Kund Mandi, Rewari, Haryana 123102", footerCredit: { text: "website powered by", developer: "Rao Devlopers", link: "https://raodevlopers.xyz" } };
+        
+        function populateGlobalUI() { /* Shared logic */ document.getElementById('headerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerSchoolName').textContent = SITE_DATA.schoolName; document.getElementById('footerAddress').textContent = SITE_DATA.address; const fPhone = document.getElementById('footerPhone'); fPhone.textContent = SITE_DATA.phone; fPhone.href = `tel:${SITE_DATA.phoneLinks[0]}`; const fEmail = document.getElementById('footerEmail'); fEmail.textContent = SITE_DATA.email; fEmail.href = `mailto:${SITE_DATA.email}`; document.getElementById('footerCredit').innerHTML = `${SITE_DATA.footerCredit.text} <a href="${SITE_DATA.footerCredit.link}" target="_blank" rel="noopener noreferrer"><strong>${SITE_DATA.footerCredit.developer}</strong></a> &copy; ${new Date().getFullYear()}`; }
+        const header = document.getElementById('siteHeader');
+        const hamburger = document.getElementById('hamburger'); const mainNav = document.getElementById('mainNav'); hamburger.addEventListener('click', () => { mainNav.classList.toggle('open'); hamburger.querySelector('i').classList.toggle('fa-bars'); hamburger.querySelector('i').classList.toggle('fa-times'); });
+        const themeToggle = document.getElementById('theme-toggle'); const currentTheme = localStorage.getItem('theme'); if (currentTheme) { document.documentElement.setAttribute('data-theme', currentTheme); if (currentTheme === 'dark') themeToggle.checked = true; } themeToggle.addEventListener('change', function() { const theme = this.checked ? 'dark' : 'light'; document.documentElement.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); });
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } }); }, { threshold: 0.1 }); document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+        
+        /* --- PAGE-SPECIFIC LOGIC --- */
+        function populateContactDetails() {
+            document.getElementById('contactAddress').textContent = SITE_DATA.address;
+            document.getElementById('contactPhone').innerHTML = SITE_DATA.phoneLinks.map(p => `<a href="tel:${p}">${p}</a>`).join('<br>');
+            const emailLink = document.getElementById('contactEmailLink');
+            emailLink.href = `mailto:${SITE_DATA.email}`;
+            emailLink.textContent = SITE_DATA.email;
+        }
+
+        const modal = document.getElementById('contactModal');
+        const modalContentEl = document.getElementById('modalContent');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        function openModal(content) { modalContentEl.innerHTML = content; modal.style.display = 'block'; }
+        function closeModal() { modal.style.display = 'none'; }
+        modalCloseBtn.onclick = closeModal; window.onclick = (event) => { if (event.target == modal) closeModal(); };
+
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (validateContactForm()) {
+                const message = { name: form.name.value, email: form.email.value, phone: form.phone.value, message: form.message.value, timestamp: new Date().toISOString() };
+                let messages = JSON.parse(localStorage.getItem('contactMessages')) || [];
+                messages.push(message);
+                localStorage.setItem('contactMessages', JSON.stringify(messages));
+                
+                openModal(`<h3><i class="fas fa-check-circle" style="color: #28a745;"></i> Message Sent!</h3><p>Thank you for reaching out. We will get back to you soon.</p>`);
+                form.reset();
+            }
+        });
+
+        function validateContactForm() {
+            let isValid = true;
+            const requiredFields = ['name', 'email', 'message'];
+            requiredFields.forEach(id => {
+                const input = document.getElementById(id);
+                const error = input.nextElementSibling;
+                if (!input.value.trim()) { error.style.display = 'block'; isValid = false; } else { error.style.display = 'none'; }
+            });
+            const email = document.getElementById('email');
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) { email.nextElementSibling.style.display = 'block'; isValid = false; }
+            const phone = document.getElementById('phone');
+            if (phone.value.trim() && !/^\d{10}$/.test(phone.value.trim())) { phone.nextElementSibling.style.display = 'block'; isValid = false; } else if (phone.value.trim()) { phone.nextElementSibling.style.display = 'none'; }
+            return isValid;
+        }
+        
+        /* --- INITIALIZE --- */
+        populateGlobalUI();
+        populateContactDetails();
+    });
+    </script>
+</body>
+</html>

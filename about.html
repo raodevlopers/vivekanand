@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Vivekanand School Kund Mandi, Rewari</title>
+    <meta name="description" content="Learn about Vivekanand School Kund Mandi, established in 1995. Our mission, vision, CBSE affiliation, top-class infrastructure, and dedicated staff.">
+    
+    <meta property="og:title" content="About Vivekanand School Kund Mandi">
+    <meta property="og:description" content="Discover our history, mission, and commitment to holistic education in Kund, Rewari since 1995.">
+    <meta property="og:image" content="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vivekanandschoolkund.com/about.html">
+
+    <link rel="icon" href="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ================================================================================
+        SHARED CSS STYLES (Same as upgraded index.html)
+        ================================================================================ */
+        :root { --primary-color: #007BFF; --secondary-color: #0056b3; --accent-color: #17a2b8; --heading-color: #1d2d44; --text-color: #343a40; --bg-color: #ffffff; --surface-color: #f8f9fa; --border-color: #dee2e6; --card-shadow: 0 4px 15px rgba(0,0,0,0.07); --border-radius: 12px; --transition-speed: 0.3s ease; font-size: 16px; }
+        [data-theme='dark'] { --primary-color: #3b82f6; --secondary-color: #60a5fa; --accent-color: #2dd4bf; --heading-color: #f1f5f9; --text-color: #cbd5e1; --bg-color: #0f172a; --surface-color: #1e293b; --border-color: #334155; --card-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.7; background-color: var(--bg-color); color: var(--text-color); transition: background-color var(--transition-speed), color var(--transition-speed); }
+        h1, h2, h3, h4 { line-height: 1.3; margin-bottom: 1rem; font-weight: 600; color: var(--heading-color); }
+        h1 { font-size: 3rem; } h2 { font-size: 2.25rem; } h3 { font-size: 1.5rem; }
+        a { text-decoration: none; color: var(--primary-color); transition: color var(--transition-speed); } a:hover { color: var(--secondary-color); }
+        img { max-width: 100%; height: auto; display: block; } ul { list-style: none; }
+        section { padding: 5rem 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { position: relative; display: inline-block; padding-bottom: 0.5rem; }
+        .section-title h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--primary-color); border-radius: 2px; }
+        .grid { display: grid; gap: 2rem; }
+        .btn { display: inline-block; padding: 0.8rem 2rem; background-image: linear-gradient(45deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: #fff; border-radius: 50px; font-weight: 600; transition: all var(--transition-speed); border: none; cursor: pointer; box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3); } .btn:hover { transform: translateY(-3px); box-shadow: 0 7px 20px rgba(0, 123, 255, 0.4); color: #fff; }
+        .card { background-color: var(--bg-color); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--card-shadow); transition: transform var(--transition-speed), box-shadow var(--transition-speed); border: 1px solid var(--border-color); } .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); } [data-theme='dark'] .card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .hidden { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; } .visible { opacity: 1; transform: translateY(0); }
+        .site-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--bg-color); padding: 0.25rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: background-color var(--transition-speed), box-shadow var(--transition-speed), padding var(--transition-speed); }
+        [data-theme='dark'] .site-header { background-color: var(--bg-color); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { height: 60px; margin-right: 1rem; }
+        .school-name { font-size: 1.25rem; font-weight: 700; color: var(--heading-color); }
+        .nav-links { display: flex; align-items: center; gap: 2rem; }
+        .nav-links a { font-weight: 500; color: var(--text-color); padding: 0.5rem 0; position: relative; }
+        .nav-links a.active, .nav-links a:hover { color: var(--primary-color); }
+        .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--primary-color); transition: width var(--transition-speed); }
+        .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+        .header-actions { display: flex; align-items: center; gap: 1rem; }
+        .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--heading-color); }
+        .theme-switch { position: relative; display: inline-block; width: 50px; height: 26px; } .theme-switch input { opacity: 0; width: 0; height: 0; } .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 26px; } .slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; } input:checked + .slider { background-color: var(--primary-color); } input:checked + .slider:before { transform: translateX(24px); } .slider .fa-sun, .slider .fa-moon { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; font-size: 12px; } .slider .fa-moon { left: 5px; } .slider .fa-sun { right: 5px; }
+        @media (max-width: 992px) { .nav-links { display: none; } .hamburger { display: block; } .main-nav.open .nav-links { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-color); box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 1rem; gap: 1rem; } .main-nav.open .nav-links a { color: var(--text-color); width: 100%; text-align: center; } }
+        .site-footer { background-color: var(--heading-color); color: #cbd5e1; padding: 4rem 1.5rem 1.5rem; } .footer-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); } .footer-col h4 { color: #fff; margin-bottom: 1.5rem; } .footer-col p, .footer-col ul li { margin-bottom: 0.75rem; } .footer-col a { color: #94a3b8; } .footer-col a:hover { color: #fff; } .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); margin-top: 2rem; } .footer-credit a { color: #fff; font-weight: bold; }
+
+        /* ================================================================================
+        PAGE-SPECIFIC CSS
+        ================================================================================ */
+        .page-header {
+            padding-top: 120px; /* Space for header */
+            padding-bottom: 60px;
+            text-align: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=1740&auto=format=fit=crop') center/cover no-repeat;
+            color: #fff;
+        }
+        .page-header h1 { color: #fff; }
+
+        .about-content-grid { grid-template-columns: 1fr 1fr; align-items: center; }
+        .about-content-grid img { border-radius: var(--border-radius); box-shadow: var(--card-shadow); }
+        .mission-vision-grid { grid-template-columns: 1fr 1fr; }
+        .mission-vision-card { border-left: 4px solid var(--primary-color); }
+        @media (max-width: 768px) { .about-content-grid, .mission-vision-grid { grid-template-columns: 1fr; } }
+
+        .infra-card .icon { font-size: 3rem; color: var(--accent-color); margin-bottom: 1rem; }
+        
+        .search-bar { max-width: 500px; margin: 0 auto 2rem; }
+        .search-bar input { width: 100%; padding: 0.8rem 1.2rem; border-radius: 50px; border: 1px solid var(--border-color); font-size: 1rem; background-color: var(--bg-color); color: var(--text-color); }
+
+        .staff-table-container { overflow-x: auto; }
+        .staff-table { width: 100%; border-collapse: collapse; text-align: left; }
+        .staff-table th, .staff-table td { padding: 1rem; border-bottom: 1px solid var(--border-color); }
+        .staff-table th { background-color: var(--surface-color); font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="index.html" class="logo-container">
+                <img src="https://i.ibb.co/vx0bbN6/Picsart-25-09-16-06-32-23-944.png" alt="Vivekanand School Kund Mandi Logo" class="logo" id="headerLogo">
+                <span class="school-name" id="headerSchoolName"></span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <label class="theme-switch" for="theme-toggle" title="Toggle dark mode">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></span>
+                </label>
+                <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <header class="page-header">
+            <div class="container hidden">
+                <h1>About Vivekanand School</h1>
+                <p>A Legacy of Excellence in Education Since 1995</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid about-content-grid">
+                    <div class="about-text hidden">
+                        <h2 style="text-align:left;">Our Journey</h2>
+                        <p><strong>Vivekanand Senior Secondary School, Kund</strong> was established in <strong>1995</strong> by the <strong>Vivekanand Education Society</strong>. Affiliated with the <strong>CBSE</strong>, we are dedicated to fostering an environment of academic excellence and holistic development from Grade 1 to 12.</p>
+                        <p>Our official website for more details is <a href="http://vivekanandschools.in" target="_blank" rel="noopener">vivekanandschools.in</a>.</p>
+                    </div>
+                    <div class="about-image hidden">
+                        <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?q=80&w=1740&auto=format=fit=crop" alt="A book representing knowledge and history">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--surface-color);">
+            <div class="container">
+                <div class="grid mission-vision-grid">
+                    <div class="card mission-vision-card hidden">
+                        <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                        <p>To provide a stimulating learning environment that maximizes individual potential and ensures students are well-equipped to meet the challenges of education, work, and life.</p>
+                    </div>
+                    <div class="card mission-vision-card hidden">
+                        <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                        <p>To be an institution of excellence, dedicated to producing leaders of the future by imparting holistic education and fostering a sense of social responsibility, ethics, and compassion.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-title hidden">
+                    <h2>Our Infrastructure</h2>
+                </div>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                    <div class="card infra-card hidden" style="text-align:center;">
+                        <div class="icon"><i class="fas fa-book-open"></i></div>
+                        <h4>Extensive Library</h4>
+                        <p>Over 3,000 books, journals, and reference materials.</p>
+                    </div>
+                    <div class="card infra-card hidden" style="text-align:center;">
+                        <div class="icon"><i class="fas fa-laptop-code"></i></div>
+                        <h4>Computer Lab</h4>
+                        <p>A modern lab with 23 computers and high-speed internet.</p>
+                    </div>
+                    <div class="card infra-card hidden" style="text-align:center;">
+                        <div class="icon"><i class="fas fa-futbol"></i></div>
+                        <h4>Sports Facilities</h4>
+                        <p>A large playground for various sports and physical activities.</p>
+                    </div>
+                     <div class="card infra-card hidden" style="text-align:center;">
+                        <div class="icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <h4>Hygienic Washrooms</h4>
+                        <p>Well-maintained and clean facilities for boys and girls.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section staff-directory" style="background-color: var(--surface-color);">
+            <div class="container">
+                <div class="section-title hidden">
+                    <h2>Meet Our Dedicated Staff</h2>
+                </div>
+                <div class="hidden">
+                    <p style="text-align:center; margin-bottom: 1rem; font-size: 1.2rem;">Principal: <strong>Sh. Ramesh Yadav</strong></p>
+                    <div class="search-bar">
+                        <input type="text" id="staffSearch" placeholder="Search by name or subject...">
+                    </div>
+                </div>
+                <div class="card staff-table-container hidden">
+                    <table class="staff-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Designation</th>
+                                <th>Subject</th>
+                                <th>Qualification</th>
+                            </tr>
+                        </thead>
+                        <tbody id="staffTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col"> <h4 id="footerSchoolName"></h4> <p id="footerAddress"></p> </div>
+            <div class="footer-col"> <h4>Quick Links</h4> <ul> <li><a href="about.html">About Us</a></li> <li><a href="admissions.html">Admissions</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="contact.html">Contact</a></li> </ul> </div>
+            <div class="footer-col"> <h4>Contact Us</h4> <p><i class="fas fa-phone"></i> <a href="tel:" id="footerPhone"></a></p> <p><i class="fas fa-envelope"></i> <a href="mailto:" id="footerEmail"></a></p> </div>
+        </div>
+        <div class="footer-bottom"> <p class="footer-credit" id="footerCredit"></p> </div>
+    </footer>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        
+        /* --- ✏️ EDIT GLOBAL & PAGE-SPECIFIC DATA HERE --- */
+        const SITE_DATA = { schoolName: "Vivekanand Senior Secondary School, Kund", phone: "+91 94668 43421", email: "yadav.vivek2325@gmail.com", address: "VPO, Mehtawas Road, Kund Mandi, Rewari, Haryana 123102", footerCredit: { text: "website powered by", developer: "Rao Devlopers", link: "https://raodevlopers.xyz" } };
+        const STAFF = [ { name: 'Mr. Sunil Kumar', designation: 'TGT', subject: 'Mathematics', qualification: 'M.Sc, B.Ed' }, { name: 'Mrs. Geeta Sharma', designation: 'PGT', subject: 'Physics', qualification: 'M.Sc, M.Phil' }, { name: 'Mr. Ashok Singh', designation: 'TGT', subject: 'English', qualification: 'M.A, B.Ed' }, { name: 'Ms. Priya Verma', designation: 'PRT', subject: 'Science', qualification: 'B.Sc, D.Ed' }, { name: 'Mr. Rajender Prasad', designation: 'PGT', subject: 'Chemistry', qualification: 'M.Sc, B.Ed' }, { name: 'Mrs. Kavita Yadav', designation: 'TGT', subject: 'Social Studies', qualification: 'M.A, B.Ed' }, { name: 'Mr. Manoj Kumar', designation: 'PET', subject: 'Physical Education', qualification: 'M.P.Ed' } ];
+        
+        /* --- SHARED JS LOGIC (Same as upgraded index.html) --- */
+        function populateGlobalUI() {
+            document.getElementById('headerSchoolName').textContent = SITE_DATA.schoolName;
+            document.getElementById('footerSchoolName').textContent = SITE_DATA.schoolName;
+            document.getElementById('footerAddress').textContent = SITE_DATA.address;
+            const footerPhone = document.getElementById('footerPhone'); footerPhone.textContent = SITE_DATA.phone; footerPhone.href = `tel:${SITE_DATA.phone}`;
+            const footerEmail = document.getElementById('footerEmail'); footerEmail.textContent = SITE_DATA.email; footerEmail.href = `mailto:${SITE_DATA.email}`;
+            const credit = document.getElementById('footerCredit'); credit.innerHTML = `${SITE_DATA.footerCredit.text} <a href="${SITE_DATA.footerCredit.link}" target="_blank" rel="noopener noreferrer"><strong>${SITE_DATA.footerCredit.developer}</strong></a> &copy; ${new Date().getFullYear()}`;
+        }
+        
+        const header = document.getElementById('siteHeader');
+        if (header.classList.contains('site-header')) { /* This page doesn't have a transparent header */ } else { window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 50)); }
+        
+        const hamburger = document.getElementById('hamburger');
+        const mainNav = document.getElementById('mainNav');
+        hamburger.addEventListener('click', () => { mainNav.classList.toggle('open'); hamburger.querySelector('i').classList.toggle('fa-bars'); hamburger.querySelector('i').classList.toggle('fa-times'); });
+        
+        const themeToggle = document.getElementById('theme-toggle');
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme) { document.documentElement.setAttribute('data-theme', currentTheme); if (currentTheme === 'dark') themeToggle.checked = true; }
+        themeToggle.addEventListener('change', function() { const theme = this.checked ? 'dark' : 'light'; document.documentElement.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); });
+
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } }); }, { threshold: 0.1 });
+        document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+
+        /* --- PAGE-SPECIFIC JS --- */
+        function renderStaff(filter = '') {
+            const tableBody = document.getElementById('staffTableBody');
+            const lowercasedFilter = filter.toLowerCase();
+            const filteredStaff = STAFF.filter(staff => staff.name.toLowerCase().includes(lowercasedFilter) || staff.subject.toLowerCase().includes(lowercasedFilter));
+            if (filteredStaff.length === 0) {
+                tableBody.innerHTML = '<tr><td colspan="4" style="text-align:center;">No staff members found.</td></tr>';
+                return;
+            }
+            tableBody.innerHTML = filteredStaff.map(staff => `<tr><td>${staff.name}</td><td>${staff.designation}</td><td>${staff.subject}</td><td>${staff.qualification}</td></tr>`).join('');
+        }
+        
+        const staffSearchInput = document.getElementById('staffSearch');
+        staffSearchInput.addEventListener('keyup', (e) => renderStaff(e.target.value));
+
+        /* --- INITIALIZE --- */
+        populateGlobalUI();
+        renderStaff();
+    });
+    </script>
+</body>
+</html>
